@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Use TanStack file routes and the shared root workspace shell for learning sections so navigation stays consistent.
+- Keep private learner records in Lovable Cloud with owner-scoped RLS; compute statistics using security-invoker aggregate views to avoid truncated datasets.
+- Keep Gateway inference in authenticated server functions and use the generated SDK contracts; the browser never receives model credentials.
+- Use semantic design tokens and Framer Motion with reduced-motion support for the educational interface.
