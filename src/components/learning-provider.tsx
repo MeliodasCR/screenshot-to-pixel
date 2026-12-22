@@ -8,7 +8,7 @@ type Profile = Database['public']['Tables']['profiles']['Row'];
 const LearningContext = createContext<{user:User|null; ready:boolean; authOpen:boolean; setAuthOpen:(v:boolean)=>void}>({user:null,ready:false,authOpen:false,setAuthOpen:()=>{}});
 export function LearningProvider({children}:{children:ReactNode}) {
  const [user,setUser]=useState<User|null>(null); const [ready,setReady]=useState(false); const [authOpen,setAuthOpen]=useState(false); const queryClient=useQueryClient();
- useEffect(()=>{ let active=true; supabase.auth.getSession().then(({data,error})=>{if(active){setUser(data.session?.user??null);setReady(true);if(error)toast.error('Your session could not be loaded. Please sign in again.');}}); const {data:{subscription}}=supabase.auth.onAuthStateChange((_event,session)=>{setUser(session?.user??null);setReady(true);setAuthOpen(false);queryClient.clear();});return()=>{active=false;subscription.unsubscribe();};},[queryClient]);
+ useEffect(()=>{ let active=true; supabase.auth.getSession().then(({data,error})=>{if(active){setUser(data.session?.user??null);setReady(true);if(error)toast.error('Your session could not be loaded. Please sign in again.');}}); const {data:{subscription}}=supabase.auth.onAuthStateChange((event,session)=>{if(event!=='SIGNED_IN'&&event!=='SIGNED_OUT'&&event!=='USER_UPDATED'&&event!=='INITIAL_SESSION')return;setUser(session?.user??null);setReady(true);setAuthOpen(false);queryClient.clear();});return()=>{active=false;subscription.unsubscribe();};},[queryClient]);
  return <LearningContext.Provider value={{user,ready,authOpen,setAuthOpen}}>{children}</LearningContext.Provider>;
 }
 export function useLearner(){return useContext(LearningContext);}
