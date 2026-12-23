@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { LibraryPage } from '@/components/learning-pages';
+export const Route=createFileRoute('/video-lessons')({head:()=>({meta:[{title:'Video lessons · General English Pro'},{name:'description',content:'Video lessons for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Video lessons · General English Pro'},{property:'og:description',content:'Video lessons for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <LibraryPage type='video'/>});

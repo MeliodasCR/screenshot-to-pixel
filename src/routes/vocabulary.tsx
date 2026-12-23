@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { VocabularyPage } from '@/components/learning-pages';
+export const Route=createFileRoute('/vocabulary')({head:()=>({meta:[{title:'Vocabulary · General English Pro'},{name:'description',content:'Vocabulary for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Vocabulary · General English Pro'},{property:'og:description',content:'Vocabulary for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <VocabularyPage/>});

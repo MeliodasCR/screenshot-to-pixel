@@ -10,33 +10,219 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CoinShopRouteImport } from './routes/coin-shop'
+import { Route as CourseRouteImport } from './routes/course'
+import { Route as ListeningRouteImport } from './routes/listening'
+import { Route as LiveLessonsRouteImport } from './routes/live-lessons'
+import { Route as NotificationsRouteImport } from './routes/notifications'
+import { Route as ProgressRouteImport } from './routes/progress'
+import { Route as ReadingRouteImport } from './routes/reading'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SpeakingRouteImport } from './routes/speaking'
+import { Route as TomiRouteImport } from './routes/tomi'
+import { Route as VideoLessonsRouteImport } from './routes/video-lessons'
+import { Route as VocabularyRouteImport } from './routes/vocabulary'
+import { Route as WordOrderRouteImport } from './routes/word-order'
+import { Route as WritingRouteImport } from './routes/writing'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CoinShopRoute = CoinShopRouteImport.update({
+  id: '/coin-shop',
+  path: '/coin-shop',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CourseRoute = CourseRouteImport.update({
+  id: '/course',
+  path: '/course',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ListeningRoute = ListeningRouteImport.update({
+  id: '/listening',
+  path: '/listening',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LiveLessonsRoute = LiveLessonsRouteImport.update({
+  id: '/live-lessons',
+  path: '/live-lessons',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NotificationsRoute = NotificationsRouteImport.update({
+  id: '/notifications',
+  path: '/notifications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgressRoute = ProgressRouteImport.update({
+  id: '/progress',
+  path: '/progress',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReadingRoute = ReadingRouteImport.update({
+  id: '/reading',
+  path: '/reading',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpeakingRoute = SpeakingRouteImport.update({
+  id: '/speaking',
+  path: '/speaking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TomiRoute = TomiRouteImport.update({
+  id: '/tomi',
+  path: '/tomi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideoLessonsRoute = VideoLessonsRouteImport.update({
+  id: '/video-lessons',
+  path: '/video-lessons',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VocabularyRoute = VocabularyRouteImport.update({
+  id: '/vocabulary',
+  path: '/vocabulary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WordOrderRoute = WordOrderRouteImport.update({
+  id: '/word-order',
+  path: '/word-order',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WritingRoute = WritingRouteImport.update({
+  id: '/writing',
+  path: '/writing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/coin-shop': typeof CoinShopRoute
+  '/course': typeof CourseRoute
+  '/listening': typeof ListeningRoute
+  '/live-lessons': typeof LiveLessonsRoute
+  '/notifications': typeof NotificationsRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tomi': typeof TomiRoute
+  '/video-lessons': typeof VideoLessonsRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/word-order': typeof WordOrderRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/coin-shop': typeof CoinShopRoute
+  '/course': typeof CourseRoute
+  '/listening': typeof ListeningRoute
+  '/live-lessons': typeof LiveLessonsRoute
+  '/notifications': typeof NotificationsRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tomi': typeof TomiRoute
+  '/video-lessons': typeof VideoLessonsRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/word-order': typeof WordOrderRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/coin-shop': typeof CoinShopRoute
+  '/course': typeof CourseRoute
+  '/listening': typeof ListeningRoute
+  '/live-lessons': typeof LiveLessonsRoute
+  '/notifications': typeof NotificationsRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tomi': typeof TomiRoute
+  '/video-lessons': typeof VideoLessonsRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/word-order': typeof WordOrderRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/coin-shop'
+    | '/course'
+    | '/listening'
+    | '/live-lessons'
+    | '/notifications'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tomi'
+    | '/video-lessons'
+    | '/vocabulary'
+    | '/word-order'
+    | '/writing'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/coin-shop'
+    | '/course'
+    | '/listening'
+    | '/live-lessons'
+    | '/notifications'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tomi'
+    | '/video-lessons'
+    | '/vocabulary'
+    | '/word-order'
+    | '/writing'
+  id:
+    | '__root__'
+    | '/'
+    | '/coin-shop'
+    | '/course'
+    | '/listening'
+    | '/live-lessons'
+    | '/notifications'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tomi'
+    | '/video-lessons'
+    | '/vocabulary'
+    | '/word-order'
+    | '/writing'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CoinShopRoute: typeof CoinShopRoute
+  CourseRoute: typeof CourseRoute
+  ListeningRoute: typeof ListeningRoute
+  LiveLessonsRoute: typeof LiveLessonsRoute
+  NotificationsRoute: typeof NotificationsRoute
+  ProgressRoute: typeof ProgressRoute
+  ReadingRoute: typeof ReadingRoute
+  SettingsRoute: typeof SettingsRoute
+  SpeakingRoute: typeof SpeakingRoute
+  TomiRoute: typeof TomiRoute
+  VideoLessonsRoute: typeof VideoLessonsRoute
+  VocabularyRoute: typeof VocabularyRoute
+  WordOrderRoute: typeof WordOrderRoute
+  WritingRoute: typeof WritingRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +234,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/coin-shop': {
+      id: '/coin-shop'
+      path: '/coin-shop'
+      fullPath: '/coin-shop'
+      preLoaderRoute: typeof CoinShopRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/course': {
+      id: '/course'
+      path: '/course'
+      fullPath: '/course'
+      preLoaderRoute: typeof CourseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/listening': {
+      id: '/listening'
+      path: '/listening'
+      fullPath: '/listening'
+      preLoaderRoute: typeof ListeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/live-lessons': {
+      id: '/live-lessons'
+      path: '/live-lessons'
+      fullPath: '/live-lessons'
+      preLoaderRoute: typeof LiveLessonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/notifications': {
+      id: '/notifications'
+      path: '/notifications'
+      fullPath: '/notifications'
+      preLoaderRoute: typeof NotificationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/progress': {
+      id: '/progress'
+      path: '/progress'
+      fullPath: '/progress'
+      preLoaderRoute: typeof ProgressRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reading': {
+      id: '/reading'
+      path: '/reading'
+      fullPath: '/reading'
+      preLoaderRoute: typeof ReadingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/speaking': {
+      id: '/speaking'
+      path: '/speaking'
+      fullPath: '/speaking'
+      preLoaderRoute: typeof SpeakingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tomi': {
+      id: '/tomi'
+      path: '/tomi'
+      fullPath: '/tomi'
+      preLoaderRoute: typeof TomiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video-lessons': {
+      id: '/video-lessons'
+      path: '/video-lessons'
+      fullPath: '/video-lessons'
+      preLoaderRoute: typeof VideoLessonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vocabulary': {
+      id: '/vocabulary'
+      path: '/vocabulary'
+      fullPath: '/vocabulary'
+      preLoaderRoute: typeof VocabularyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/word-order': {
+      id: '/word-order'
+      path: '/word-order'
+      fullPath: '/word-order'
+      preLoaderRoute: typeof WordOrderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/writing': {
+      id: '/writing'
+      path: '/writing'
+      fullPath: '/writing'
+      preLoaderRoute: typeof WritingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CoinShopRoute: CoinShopRoute,
+  CourseRoute: CourseRoute,
+  ListeningRoute: ListeningRoute,
+  LiveLessonsRoute: LiveLessonsRoute,
+  NotificationsRoute: NotificationsRoute,
+  ProgressRoute: ProgressRoute,
+  ReadingRoute: ReadingRoute,
+  SettingsRoute: SettingsRoute,
+  SpeakingRoute: SpeakingRoute,
+  TomiRoute: TomiRoute,
+  VideoLessonsRoute: VideoLessonsRoute,
+  VocabularyRoute: VocabularyRoute,
+  WordOrderRoute: WordOrderRoute,
+  WritingRoute: WritingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

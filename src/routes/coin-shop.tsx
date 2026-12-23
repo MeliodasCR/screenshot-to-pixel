@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { CoinShopPage } from '@/components/learning-pages';
+export const Route=createFileRoute('/coin-shop')({head:()=>({meta:[{title:'Coin shop · General English Pro'},{name:'description',content:'Coin shop for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Coin shop · General English Pro'},{property:'og:description',content:'Coin shop for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <CoinShopPage/>});

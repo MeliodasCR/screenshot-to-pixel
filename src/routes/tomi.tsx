@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { TomiWorkspace } from '@/components/tomi-workspace';
+export const Route=createFileRoute('/tomi')({head:()=>({meta:[{title:'Tomi AI tutor · General English Pro'},{name:'description',content:'Tomi AI tutor for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Tomi AI tutor · General English Pro'},{property:'og:description',content:'Tomi AI tutor for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <TomiWorkspace/>});

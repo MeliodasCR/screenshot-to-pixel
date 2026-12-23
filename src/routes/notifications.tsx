@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { NotificationsPage } from '@/components/learning-pages';
+export const Route=createFileRoute('/notifications')({head:()=>({meta:[{title:'Notifications · General English Pro'},{name:'description',content:'Notifications for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Notifications · General English Pro'},{property:'og:description',content:'Notifications for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <NotificationsPage/>});

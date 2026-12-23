@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { WordOrder } from '@/components/exercises';
+export const Route=createFileRoute('/word-order')({head:()=>({meta:[{title:'Word order · General English Pro'},{name:'description',content:'Word order for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Word order · General English Pro'},{property:'og:description',content:'Word order for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <WordOrder/>});

@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { WritingSpeaking } from '@/components/writing-speaking';
+export const Route=createFileRoute('/speaking')({head:()=>({meta:[{title:'Speaking · General English Pro'},{name:'description',content:'Speaking for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Speaking · General English Pro'},{property:'og:description',content:'Speaking for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <WritingSpeaking mode='speaking'/>});

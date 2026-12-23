@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { SkillExercise } from '@/components/exercises';
+export const Route=createFileRoute('/reading')({head:()=>({meta:[{title:'Reading · General English Pro'},{name:'description',content:'Reading for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'Reading · General English Pro'},{property:'og:description',content:'Reading for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <SkillExercise skill='reading'/>});

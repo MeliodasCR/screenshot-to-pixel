@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { CoursePage } from '@/components/learning-pages';
+export const Route=createFileRoute('/course')({head:()=>({meta:[{title:'My learning path · General English Pro'},{name:'description',content:'My learning path for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:title',content:'My learning path · General English Pro'},{property:'og:description',content:'My learning path for your English learning journey. Small steps, lasting progress with General English Pro.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:()=> <CoursePage/>});
